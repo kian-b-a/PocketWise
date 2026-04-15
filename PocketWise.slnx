@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="PocketWise.API/PocketWise.API.csproj" />
+  <Project Path="PocketWise.Core/PocketWise.Core.csproj" />
+  <Project Path="PocketWise.Data/PocketWise.Data.csproj" />
+  <Project Path="PocketWise.Tests/PocketWise.Tests.csproj" />
+</Solution>
